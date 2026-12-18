@@ -1,146 +1,174 @@
 {
-  "generated_at": "2026-12-17T20:33:16.661788+00:00",
+  "generated_at": "2026-12-18T05:16:36.655635+00:00",
   "story_count": 1364,
   "source_status": [
     {
       "source": "India Macro",
-      "ok": true,
-      "count": 83
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "India Policy & Regulation",
-      "ok": true,
-      "count": 33
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "India Corporate Signals",
-      "ok": true,
-      "count": 37
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "Agriculture India",
-      "ok": true,
-      "count": 42
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "Agri Inputs & Technology",
-      "ok": true,
-      "count": 54
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "Food Dairy Allied",
-      "ok": true,
-      "count": 51
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "Agri Trade & Commodities",
-      "ok": true,
-      "count": 56
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "FMCG India",
-      "ok": true,
-      "count": 42
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "FMCG Channels",
-      "ok": true,
-      "count": 50
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "FMCG Economics",
-      "ok": true,
-      "count": 42
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "FMCG Players",
-      "ok": true,
-      "count": 67
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "India Pharma",
-      "ok": true,
-      "count": 93
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "Biotech & Biopharma",
-      "ok": true,
-      "count": 92
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "Pharma Regulation & Exports",
-      "ok": true,
-      "count": 51
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "Pharma Players",
-      "ok": true,
-      "count": 58
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "Consulting & Strategy",
-      "ok": true,
-      "count": 31
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "Consulting Firms",
-      "ok": true,
-      "count": 37
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "Operations India",
-      "ok": true,
-      "count": 48
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "Manufacturing Signals",
-      "ok": true,
-      "count": 58
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "Global Supply Chain",
-      "ok": true,
-      "count": 52
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "Product Strategy",
-      "ok": true,
-      "count": 31
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "Innovation & Product",
-      "ok": true,
-      "count": 29
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "Commercial Strategy",
-      "ok": true,
-      "count": 37
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "Pricing & Brands",
-      "ok": true,
-      "count": 22
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "India Global Trade",
-      "ok": true,
-      "count": 96
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "Geopolitics & Business",
-      "ok": true,
-      "count": 54
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "Commodities & Energy",
-      "ok": true,
-      "count": 87
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "Global Agriculture",
-      "ok": true,
-      "count": 97
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 503: Service Unavailable"
     }
   ],
   "stories": [
